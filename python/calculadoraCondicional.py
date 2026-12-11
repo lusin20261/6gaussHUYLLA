@@ -25,6 +25,15 @@ elif opcion == "2":
     num2 = input("num2")
 print("El resultado de la resta es:", num1 - num2)
 
-elif opcion == "3":
-  print ("Gracias para utilizar la calculador)
-         
+elif opcion == "3"
+print ("Gracias por la calculadra.")
+break
+
+else:
+   print("Opciom incorrecta.Intenta nuevamente.")
+
+         #Aqui podemos agregar mas operacines, coomo multipicasion y divicion print 
+ 
+print("===============")
+print(" Hasta pronto ")
+print("==============")
